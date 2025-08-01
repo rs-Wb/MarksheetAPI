@@ -1,0 +1,25 @@
+﻿@page
+@model MarksheetWebUI.Pages.Student.LoginModel
+@{
+    ViewData["Title"] = "Student Portal";
+}
+<div class="container vh-100 d-flex align-items-center justify-content-center bg-gradient">
+    <div class="card shadow-lg p-4 slide-in border-0" style="max-width:400px; width:100%;">
+        <h2 class="card-title text-center mb-4 text-success fw-bold">📜 Find Your Marksheet</h2>
+        <form method="post" class="fade-in">
+            <div class="form-group mb-3">
+                <label class="fw-semibold">School Name</label>
+                <input asp-for="SchoolName" class="form-control rounded-pill shadow-sm" />
+            </div>
+            <div class="form-group mb-4">
+                <label class="fw-semibold">Student ID</label>
+                <input asp-for="StudentId" class="form-control rounded-pill shadow-sm" />
+            </div>
+            <button type="submit" class="btn btn-success w-100 rounded-pill shadow">Find Marksheet</button>
+            @if (!string.IsNullOrEmpty(Model.AlertMsg))
+            {
+                <div class="alert alert-info mt-3 slide-in">@Model.AlertMsg</div>
+            }
+        </form>
+    </div>
+</div>

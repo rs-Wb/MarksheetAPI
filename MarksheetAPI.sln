@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarksheetAPI", "MarksheetAPI\MarksheetAPI.csproj", "{B1CF06DA-0AD5-EB13-0286-F0AA9900DC5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarksheetWebUI", "MarksheetWebUI\MarksheetWebUI.csproj", "{E938FAC0-3C08-0EFD-CE43-6313F9799B57}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1CF06DA-0AD5-EB13-0286-F0AA9900DC5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1CF06DA-0AD5-EB13-0286-F0AA9900DC5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1CF06DA-0AD5-EB13-0286-F0AA9900DC5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1CF06DA-0AD5-EB13-0286-F0AA9900DC5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E938FAC0-3C08-0EFD-CE43-6313F9799B57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E938FAC0-3C08-0EFD-CE43-6313F9799B57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E938FAC0-3C08-0EFD-CE43-6313F9799B57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E938FAC0-3C08-0EFD-CE43-6313F9799B57}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6810D88D-4742-486A-AAD3-E2693BBA2307}
+	EndGlobalSection
+EndGlobal

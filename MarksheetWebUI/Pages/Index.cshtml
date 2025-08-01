@@ -1,0 +1,15 @@
+﻿@page
+@model MarksheetWebUI.Pages.IndexModel
+@{
+    ViewData["Title"] = "MarksheetApp – Home";
+}
+<div class="container vh-100 d-flex align-items-center justify-content-center bg-gradient">
+    <div class="card shadow-lg p-4 slide-in border-0" style="max-width:400px; width:100%;">
+        <h2 class="text-center mb-4 fw-bold text-primary">🎓 Welcome to MarksheetApp</h2>
+        <p class="text-center text-muted">Please proceed to login:</p>
+        <div class="d-grid gap-3">
+            <a href="/College/Login" class="btn btn-primary btn-lg rounded-pill shadow-sm">College / Admin</a>
+            <!-- MODIFICATION: The Student button has been removed -->
+        </div>
+    </div>
+</div>

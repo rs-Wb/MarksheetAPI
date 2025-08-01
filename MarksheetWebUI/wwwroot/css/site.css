@@ -1,0 +1,152 @@
+/* --- DARK MODE FULL PAGE THEME --- */
+body.dark-mode,
+body.dark-mode .bg-gradient {
+    background: linear-gradient(135deg, #232526, #393e46) !important;
+    color: #e0e0e0 !important;
+}
+
+body.dark-mode {
+    transition: background 0.5s, color 0.5s;
+}
+
+    /* Navbar styles */
+    body.dark-mode .navbar,
+    body.dark-mode .navbar.navbar-light,
+    body.dark-mode .navbar.bg-light {
+        background: #232526 !important;
+        border-bottom: 1px solid #333 !important;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.16);
+    }
+
+        body.dark-mode .navbar .navbar-brand,
+        body.dark-mode .navbar .nav-link,
+        body.dark-mode .navbar .navbar-toggler-icon {
+            color: #00ffd0 !important;
+            text-shadow: 0 1px 4px #0002;
+        }
+
+            body.dark-mode .navbar .nav-link.active {
+                color: #fff !important;
+                font-weight: bold;
+            }
+
+        body.dark-mode .navbar .navbar-brand {
+            font-weight: bold;
+            color: #00ffd0 !important;
+        }
+
+        body.dark-mode .navbar .dropdown-menu,
+        body.dark-mode .navbar .dropdown-item {
+            background: #232526;
+            color: #eee;
+        }
+
+            body.dark-mode .navbar .dropdown-item:hover,
+            body.dark-mode .navbar .dropdown-item:focus {
+                background: #393e46;
+                color: #00ffd0;
+            }
+
+    /* Card, form, alert styles */
+    body.dark-mode .card {
+        background: #2a2d34 !important;
+        color: #f0f0f0 !important;
+        border: 1px solid #444;
+    }
+
+    body.dark-mode .form-control {
+        background-color: #1e2127 !important;
+        color: #e0e0e0 !important;
+        border-color: #444 !important;
+    }
+
+        body.dark-mode .form-control::placeholder {
+            color: #aaa;
+            opacity: 1;
+        }
+
+        body.dark-mode .form-control:focus {
+            border-color: #00ffd0 !important;
+            box-shadow: 0 0 0 0.17rem #00ffd042;
+        }
+
+    body.dark-mode label,
+    body.dark-mode .fw-semibold {
+        color: #00ffd0 !important;
+    }
+
+    body.dark-mode .btn-primary {
+        background-color: #0d6efd !important;
+        border-color: #575757 !important;
+        color: #fff !important;
+    }
+
+    body.dark-mode .btn-success {
+        background-color: #10b981 !important;
+        border-color: #49d6a7 !important;
+        color: #fff !important;
+    }
+
+    body.dark-mode .btn:hover {
+        filter: brightness(1.13);
+    }
+
+    body.dark-mode .alert-info {
+        background-color: #253053 !important;
+        color: #dadada !important;
+        border-color: #444 !important;
+    }
+
+    body.dark-mode .spinner-border {
+        border-color: #00ffd0 #232526 #00ffd0 #232526;
+    }
+
+    body.dark-mode ::selection {
+        background: #10b981;
+        color: #222;
+    }
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    animation: fadeInAnim 1.2s ease forwards;
+}
+
+@keyframes fadeInAnim {
+    to {
+        opacity: 1;
+    }
+}
+
+.slide-in {
+    animation: slideIn 1s cubic-bezier(.22,.68,0,1.71);
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(35px);
+        opacity: 0;
+    }
+
+    to {
+        transform: none;
+        opacity: 1;
+    }
+}
+/* Rounded and shadowed inputs/buttons look softer */
+.form-control, .btn {
+    transition: all 0.3s ease;
+}
+
+    .form-control:focus {
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, .25);
+    }
+/* Optional: subtle card hover effect */
+.card:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+}
+/* Optional: button hover glow in dark mode */
+body.dark-mode .btn:hover {
+    filter: brightness(1.15);
+}

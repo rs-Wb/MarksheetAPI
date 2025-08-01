@@ -1,0 +1,6 @@
+@MarksheetAPI_HostAddress = http://localhost:5160
+
+GET {{MarksheetAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

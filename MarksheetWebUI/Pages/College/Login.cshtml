@@ -1,0 +1,36 @@
+﻿@page
+@model MarksheetWebUI.Pages.College.LoginModel
+@{
+    ViewData["Title"] = "College Admin Login";
+}
+<div class="container vh-100 d-flex align-items-center justify-content-center bg-gradient">
+    <div class="card shadow-lg p-4 slide-in border-0" style="max-width:400px; width:100%;">
+        <h2 class="card-title text-center mb-4 text-primary fw-bold">🔑 College / Admin Login</h2>
+        <form method="post" class="fade-in">
+            <div class="form-group mb-3">
+                <label asp-for="Username" class="fw-semibold"></label>
+                <input asp-for="Username" class="form-control rounded-pill shadow-sm" autocomplete="username" />
+            </div>
+            <div class="form-group mb-4">
+                <label asp-for="Password" class="fw-semibold"></label>
+                <input asp-for="Password" type="password" class="form-control rounded-pill shadow-sm" autocomplete="current-password" />
+            </div>
+            <button type="submit" class="btn btn-primary w-100 rounded-pill shadow">Login</button>
+
+            <!-- Links Section -->
+            <div class="d-flex justify-content-between mt-3">
+                <a href="/College/ForgotPassword" class="link-secondary small text-decoration-none">
+                    <i class="bi bi-question-circle"></i> Forgot password?
+                </a>
+                <a href="/College/Register" class="link-success small text-decoration-none">
+                    <i class="bi bi-person-plus"></i> Register Now
+                </a>
+            </div>
+
+            @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+            {
+                <div class="alert alert-danger mt-3 slide-in">@Model.ErrorMessage</div>
+            }
+        </form>
+    </div>
+</div>

@@ -1,0 +1,77 @@
+﻿@* MarksheetApp Layout with Full Dark Mode Support *@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - MarksheetApp</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Bootstrap Icons for moon/sun toggle -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+    <!-- Your custom CSS -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body class="d-flex flex-column" style="min-height: 100vh;">
+    <!-- Dark Mode Toggle Button (floating, top right) -->
+    <button id="darkModeToggle"
+            class="btn btn-outline-primary position-fixed rounded-circle shadow"
+            style="top:20px; right:20px; width:48px; height:48px; z-index:1050;"
+            title="Toggle Dark Mode" aria-label="Toggle Dark Mode">
+        <i class="bi bi-moon-fill fs-4"></i>
+    </button>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/">MarksheetApp</a>
+        </div>
+    </nav>
+
+    <!-- Main Page Content -->
+    <!-- MODIFICATION: The main tag now handles the content centering and padding -->
+    <main role="main" class="container py-4 d-flex flex-grow-1 align-items-center justify-content-center">
+        @RenderBody()
+    </main>
+
+    <!-- Footer section -->
+    <footer class="footer border-top py-3 mt-auto bg-light">
+        <div class="container text-center">
+            <span class="text-muted">&copy; @DateTime.Now.Year - Design & Developed by RS Webtechsoft Pvt Ltd</span>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Dark Mode Toggle Script -->
+    <script>
+        // Utility to set theme for dark mode (with icon switch)
+        function applyDarkMode(isDark) {
+            document.body.classList.toggle('dark-mode', isDark);
+            var btnIcon = document.querySelector('#darkModeToggle i');
+            if (!btnIcon) return;
+            if (isDark) {
+                btnIcon.classList.remove('bi-moon-fill');
+                btnIcon.classList.add('bi-sun-fill');
+            } else {
+                btnIcon.classList.remove('bi-sun-fill');
+                btnIcon.classList.add('bi-moon-fill');
+            }
+        }
+
+        // Remember/restore mode
+        var savedMode = localStorage.getItem('darkMode');
+        if (savedMode === 'enabled') applyDarkMode(true);
+
+        // Toggle on button click
+        document.getElementById('darkModeToggle').onclick = function () {
+            var enabled = document.body.classList.toggle('dark-mode');
+            localStorage.setItem('darkMode', enabled ? 'enabled' : 'disabled');
+            applyDarkMode(enabled);
+        };
+    </script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
